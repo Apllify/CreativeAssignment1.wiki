@@ -1,4 +1,4 @@
-# Welcome to the first creative assignment's wiki !
+# Welcome to the first creative assignment's documentation !
 
 Here will be a bit of info on every method available for use. This should get updated if the code itself is also updated.
 
